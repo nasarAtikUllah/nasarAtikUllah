@@ -1,42 +1,25 @@
-# Hi, I'm Atik Ullah Nasar 👋
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="assets/banner-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Atik Ullah Nasar, full-stack Laravel developer" width="100%">
+</picture>
 
-💻 **Full-Stack Web Developer (PHP / Laravel)**
-⚡ Passionate about building fast, secure, and scalable web applications and APIs.
+I build web applications and APIs with PHP and Laravel, from the database to the browser. I care about clean architecture, security and pages that load fast.
 
----
+**Open to Laravel, backend and full-stack roles.** [Email me](mailto:atikullah.art@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/atik-ullah-nasar-0a9501347/).
 
-## 🚀 About Me
+## What I work on
 
-- 🔹 Skilled in **PHP, Laravel, Livewire, Alpine.js, MySQL, REST APIs**
-- 🔹 Experienced in building **multi-tenant SaaS** platforms with role-based access control
-- 🔹 Proficient in responsive UI with **Tailwind CSS** and Bootstrap
-- 🔹 Focused on clean architecture, API design, security, and performance
-- 🔹 Open to Laravel / Backend / Full-Stack Developer roles
+- **Multi-tenant SaaS** with role-based access control
+- **Online shops and admin panels** with Livewire, Blade and Tailwind CSS
+- **REST APIs** with Laravel Sanctum and MySQL
 
----
+## Stack
 
-
-**Tech:** Laravel, REST API, Sanctum, MySQL
-
----
-
-## 🛠 Tech Stack
-
-**Backend:** PHP, Laravel, REST API, Laravel Sanctum, MySQL
-**Frontend:** HTML, CSS, JavaScript (ES6+), Livewire, Alpine.js, Tailwind CSS, Bootstrap
-**Tools & Others:** Git, GitHub, Postman, Composer, Linux
-
----
-
-## 📊 GitHub Stats
-
-![Atik's GitHub stats](https://github-readme-stats.vercel.app/api?username=nasarAtikUllah&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nasarAtikUllah&layout=compact)
-
----
-
-## 📫 Connect with Me
-
-[💼 LinkedIn](https://www.linkedin.com/in/atik-ullah-nasar-0a9501347/)
-📧 Email: atikullah.art@gmail.com
-```
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="assets/stack-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Backend: PHP, Laravel, REST APIs, Sanctum, MySQL. Frontend: Livewire, Inertia.js, Blade, Alpine.js, Tailwind CSS, Bootstrap, JavaScript. Tools: Git, GitHub, Composer, Postman, Linux." width="100%">
+</picture>
